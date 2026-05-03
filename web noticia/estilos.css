@@ -1,0 +1,118 @@
+/* Configuración General */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navegación */
+nav ul {
+    display: flex;
+    justify-content: center;
+    background-color: #333333;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+}
+
+nav ul li {
+    color: #ffffff;
+    margin: 0 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav ul li:hover {
+    color: #ffcc00;
+}
+
+/* Control de Secciones */
+.seccion {
+    display: none;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.activa {
+    display: block;
+}
+
+/* ESTRUCTURA DE NOTICIAS (Adiós al espacio blanco) */
+.fila-noticias {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+    align-items: start; /* Alinea todo arriba para evitar estiramientos */
+}
+
+.noticia-grande, article, .juego {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.secundarias {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Multimedia */
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.contenedor-video {
+    position: relative;
+    padding-bottom: 56.25%; /* Relación 16:9 */
+    height: 0;
+    overflow: hidden;
+}
+
+.contenedor-video iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+/* Detalles de Texto */
+h2, h3 {
+    margin-top: 15px;
+    color: #333;
+}
+
+.fuente {
+    font-size: 0.85em;
+    color: #888;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.divisor {
+    border: 0;
+    border-top: 1px solid #dddddd;
+    margin: 40px 0;
+}
+
+/* Responsive para Celulares */
+@media (max-width: 768px) {
+    .fila-noticias {
+        grid-template-columns: 1fr;
+    }
+}

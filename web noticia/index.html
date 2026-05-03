@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Periódico Digital</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>📰 Mi Periódico Digital</h1>
+</header>
+
+<nav>
+    <ul>
+        <li onclick="mostrarSeccion('inicio')">Inicio</li>
+        <li onclick="mostrarSeccion('noticias')">Noticias</li>
+        <li onclick="mostrarSeccion('juegos')">Juegos</li>
+    </ul>
+</nav>
+
+<main>
+
+    <!-- 🏠 SECCIÓN INICIO -->
+    <section id="inicio" class="seccion activa">
+        <div class="noticia-grande">
+            <img src="https://picsum.photos" alt="Bienvenida">
+            <h2>Bienvenido</h2>
+            <p>Este es mi periódico digital.</p>
+        </div>
+    </section>
+
+    <!-- 📰 SECCIÓN NOTICIAS -->
+    <section id="noticias" class="seccion">
+        
+        <!-- BLOQUE DE NOTICIA 1 -->
+        <div class="fila-noticias">
+            <div class="columna-principal">
+                <div class="noticia-grande">
+                    <img src="pu.jpg" alt="Noticia Principal">
+                    <h2>Noticia Principal: 31 Minutos</h2>
+                    <p>Información importante del día sobre el magno evento en el Zócalo.</p>
+                    <p class="fuente">Fuente: Yahoo Noticias</p>
+                </div>
+            </div>
+
+            <div class="secundarias">
+                <article>
+                    <img src="jus.avif" alt="Info extra">
+                    <h3>Información</h3>
+                    <p>Ciudad de México, 30 de abril 2026. 230,000 personas asistieron al concierto.</p>
+                    <p class="fuente">Fuente: El Universal</p>
+                </article>
+
+                <article>
+                    <div class="contenedor-video">
+                        <iframe src="https://www.youtube.com/embed/PEuBMoi5Nq4" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>Video del Show</h3>
+                    <p>El espectáculo fue organizado por la Secretaría de Cultura capitalina.</p>
+                    <p class="fuente">Fuente: @larazon_mx</p>
+                </article>
+            </div>
+        </div>
+
+        <hr class="divisor">
+
+        <!-- BLOQUE DE NOTICIA 2 (Ejemplo para futuras noticias) -->
+        <div class="fila-noticias">
+            <div class="columna-principal">
+                <div class="noticia-grande">
+                    <img src="pu.jpg" alt="Nueva noticia">
+                    <h2>Segunda Noticia Principal</h2>
+                    <p>Aquí irá tu siguiente gran contenido. Esta sección ya es independiente y no dejará espacios en blanco.</p>
+                    <p class="fuente">Fuente: Tu Periódico</p>
+                </div>
+            </div>
+
+            <div class="secundarias">
+                <article>
+                    <h3>Breves de hoy</h3>
+                    <p>Más noticias secundarias que acompañan el diseño.</p>
+                </article>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- 🎮 SECCIÓN JUEGOS -->
+    <section id="juegos" class="seccion">
+        <div class="juego">
+            <h2>🎮 Adivina el número</h2>
+            <p>Del 1 al 10</p>
+            <input type="number" id="numero">
+            <button onclick="jugar()">Intentar</button>
+            <p id="resultado"></p>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
